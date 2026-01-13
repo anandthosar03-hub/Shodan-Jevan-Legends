@@ -29,30 +29,6 @@ This project is designed for **authorized security testing, red teaming labs, an
 4. Stores structured scan results locally  
 5. Orchestrates scanning workflow via a central controller  
 
----
-
-## 📂 Project Structure
-
-portscan_toolkit/
-│
-├── cli.py                          # Command-line interface
-├── requirements.txt                # Python dependencies
-├── pyproject.toml                  # Project metadata
-├── .env.example                    # Environment variables template
-│
-├── portscan/
-│ ├── active_scanner.py             # Async port scanner
-│ ├── shodan_enricher.py            # Shodan intelligence integration
-│ ├── orchestrator.py               # Scan workflow controller
-│ ├── utils.py                      # Helper utilities
-│ └── store.py                      # Result storage module
-│
-├── install_linux.sh                # Linux setup script
-└── install_windows.ps1             # Windows setup script
-
-
-
----
 
 ## ⚙️ Requirements
 
