@@ -1,0 +1,5 @@
+shodan
+httpx
+typer[all]
+python-dotenv
+pytest
